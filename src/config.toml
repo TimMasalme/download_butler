@@ -1,0 +1,182 @@
+[general]
+
+# Change this to your Downloads folder.
+downloads = "C:/Users/YOUR_USERNAME/Downloads"
+
+
+[rules]
+
+Images = [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif",
+    ".webp",
+    ".bmp",
+    ".svg",
+    ".ico",
+    ".tiff",
+    ".tif",
+    ".heic",
+    ".avif"
+]
+
+Documents = [
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".odt",
+    ".txt",
+    ".rtf",
+    ".xls",
+    ".xlsx",
+    ".ods",
+    ".ppt",
+    ".pptx",
+    ".md",
+    ".csv",
+    ".epub"
+]
+
+Archives = [
+    ".zip",
+    ".rar",
+    ".7z",
+    ".tar",
+    ".gz",
+    ".bz2",
+    ".tgz",
+    ".iso"
+]
+
+Installers = [
+    ".exe",
+    ".msi",
+    ".msix",
+    ".dmg",
+    ".deb",
+    ".appimage"
+]
+
+Web = [
+    ".html",
+    ".htm",
+    ".css",
+    ".json",
+    ".xml"
+]
+
+Video = [
+    ".mp4",
+    ".mkv",
+    ".webm",
+    ".mov",
+    ".avi",
+    ".wmv",
+    ".flv",
+    ".m4v"
+]
+
+Audio = [
+    ".mp3",
+    ".wav",
+    ".flac",
+    ".ogg",
+    ".m4a",
+    ".aac",
+    ".opus"
+]
+
+Coding = [
+    ".js",
+    ".py",
+    ".lua",
+    ".jsx",
+    ".toml"
+]
+
+Skybox = [
+    ".scmskybox"
+]
+
+Gaea = [
+    ".tor",
+    ".graphlet",
+    ".resource",
+    ".terrain"
+]
+
+Meshes = [
+    ".scm"
+]
+
+FAFReplays = [
+    ".fafreplay"
+]
+
+
+[subsort]
+# Per-category switch: true = split this category into
+# subfolders by file extension (e.g. Coding/JS/, Coding/PY/).
+# false or omitted = files stay directly in the category
+# folder, as before.
+Coding = true
+
+
+[behavior]
+
+# Files with unknown extensions go here, sorted into a
+# subfolder per extension (e.g. Other/XYZ/file.xyz).
+unknown = "Other"
+
+# Options:
+# rename    -> file.pdf, file (1).pdf, file (2).pdf
+# skip      -> leave the new file untouched
+# overwrite -> replace the existing file
+duplicate = "rename"
+
+# A file must have the same size for this many checks
+# before it is considered finished.
+stability_checks = 3
+
+# Seconds between size checks.
+stability_delay = 1.0
+
+# How many session log files to keep in the logs/ folder. Each
+# run (start to Ctrl+C / exit) writes its own log file; the
+# oldest ones beyond this limit are deleted on startup.
+# 0 = keep every log forever.
+max_log_files = 20
+
+
+[hotkeys]
+
+# Global hotkey that undoes the last file move. Works system-wide -
+# the Downloads folder does not need to be open or focused. Needs
+# the "keyboard" package (pip install keyboard). Format examples:
+# "ctrl+alt+z", "ctrl+shift+u", "f9".
+undo_move = "ctrl+alt+z"
+
+# How many seconds the file restored by Undo stays put before
+# Download Butler automatically sorts it again.
+undo_grace_period = 15
+
+# Toggles pause: while paused, new and existing files are left
+# alone, so you can dump a big batch of mixed files into Downloads
+# and sort them all at once by resuming afterwards.
+pause_resume = "ctrl+alt+p"
+
+# Shows/hides the small overlay window (bottom-right corner).
+toggle_overlay = "ctrl+alt+o"
+
+
+[overlay]
+
+# Whether the little Pause/Resume/Undo overlay window shows up
+# when Download Butler starts. You can still show/hide it later
+# with the toggle hotkey above, or the "x" button on the overlay.
+enabled = true
+
+# Distance in pixels from the bottom-right corner of the screen.
+margin_x = 20
+margin_y = 20
